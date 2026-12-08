@@ -1,16 +1,16 @@
 <!--
 Jak zapsat návrh (do nového specu tento komentář nekopíruj).
-Co ještě není v kódu, nese `návrh T-xxx` s ID úkolu, který to implementuje. Tvar je všude stejný, aby šla všechna místa úkolu najít přes `grep -rn "návrh T-xxx" docs/`:
-- nový spec: nadpis `# <Název> (návrh T-xxx)`,
-- nová sekce: `## <Název> (návrh T-xxx)`,
-- změna existující sekce: blok pod platným textem `> **návrh T-xxx:** …`, odstranění `> **návrh T-xxx:** odstranit.`,
-- druhý návrh ke stejné sekci přidá vlastní blok a uvede `závisí na T-yyy`.
+- `Stav`: `návrh` (neschválený), `schváleno` (schválený, ještě není v kódu), `platí` (popisuje kód). Spec, který platí, zůstává `platí`, i když v něm je návrh změny.
+- `Vazby`: úkoly, které mají ve specu návrh. Nepovinné.
+- Nový spec je celý návrh, uvnitř se nic neoznačuje.
+- Změna specu, který platí: nová sekce `## <Název> (návrh)`, změna existující sekce blok pod platným textem `> **návrh:** …`, odstranění `> **návrh:** odstranit.`
 -->
 
 # <Název>
 
 <Jedna věta: co spec pokrývá a co do něj nepatří.>
 
+Stav: <návrh | schváleno | platí>. Vazby: <T-xxx>.
 Kód: `<cesta>`. Požadavky: <FR-xxx, NFR-xxx>.
 
 ## Jak funguje

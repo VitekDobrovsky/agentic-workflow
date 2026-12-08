@@ -8,7 +8,7 @@ Přehled toho, jak projekt funguje uvnitř. Soubor se načítá v každém sezen
 
 ## Specy
 
-Co který spec pokrývá a kde je jeho kód. Spec, který je zatím jen navržený, má u názvu `(návrh T-xxx)`.
+Co který spec pokrývá a kde je jeho kód.
 
 | Spec | Co pokrývá | Kód |
 |---|---|---|
@@ -16,7 +16,7 @@ Co který spec pokrývá a kde je jeho kód. Spec, který je zatím jen navržen
 
 ## Externí závislosti
 
-Služby, API a systémy mimo projekt. U každé jen to, co ji projekt používá nebo co jí poskytuje, a odkaz na její dokumentaci. Jak s ní projekt zachází, popisuje spec toku, který ji používá. Závislost, která je zatím jen navržená, má u názvu `(návrh T-xxx)`, změna existující má pod sebou blok `> **návrh T-xxx:** …`.
+Služby, API a systémy mimo projekt. U každé jen to, co ji projekt používá nebo co jí poskytuje, a odkaz na její dokumentaci. Jak s ní projekt zachází, popisuje spec toku, který ji používá. Závislost, která je zatím jen navržená, má u názvu `(návrh)`, změna existující má pod sebou blok `> **návrh:** …`. Úkol, ke kterému návrh patří, je ve `Vazby` specu toku, který závislost používá.
 
 - <název> ([dokumentace](<odkaz>)): <co ji projekt používá nebo co jí poskytuje>.
 
