@@ -1,8 +1,6 @@
 > **Šablona workflow.** Dává projektu jednotná pravidla a dokumentaci pro práci s Claude Code.
 >
-> 1. Dostaň obsah tohoto repa do repa projektu jedním ze dvou způsobů. Oba do `.claude/workflow/sync-point` zapíšou hash commitu šablony.
->    - Na GitHubu stáhni **Code → Download ZIP** a rozbal ho do repa projektu.
->    - Z klonu šablony spusť `git archive HEAD | tar -x -C <cesta k projektu>`.
+> 1. V kořeni repa projektu spusť `curl -fsSL https://raw.githubusercontent.com/VitekDobrovsky/agentic-workflow/HEAD/install.sh | sh`. Skript potřebuje `git`, `curl` a `tar`, na Windows běží v Git Bash nebo WSL. Soubory, které v projektu už jsou, nepřepíše a vypíše je. Do `.claude/workflow/sync-point` zapíše hash commitu šablony.
 > 2. V Claude Code spusť `/setup-workflow <název projektu>`.
 > 3. Vyber, co chceš vyplnit: `CLAUDE.md` s tímto README, `docs/REQUIREMENTS.md`, `docs/ARCHITECTURE.md` se specy. Soubory se vyplňují v tomhle pořadí, požadavky jsou volitelné. Claude se ptá, ukáže návrh a zapíše ho až po tvém schválení.
 >

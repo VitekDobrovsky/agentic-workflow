@@ -1,1 +1,2 @@
-.claude/workflow/sync-point export-subst
+install.sh export-ignore
+.gitattributes export-ignore

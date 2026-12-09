@@ -13,7 +13,7 @@ Přečti `.claude/workflow/sync-point`. Obsahuje hash posledního commitu šablo
 
 - Když je tohle repo samotná šablona `agentic-workflow`, řekni to uživateli a skonči.
 - K šabloně přistupuj přes GitHub MCP, nebo přes `gh` CLI. Když není dostupné ani jedno, řekni to uživateli a skonči.
-- Když soubor chybí nebo obsahuje `$Format:%H$`, šablona nebyla nainstalovaná přes ZIP ani `git archive`. Dohledej sync point:
+- Když soubor chybí nebo neobsahuje hash commitu, šablona nebyla nainstalovaná instalačním skriptem. Dohledej sync point:
   1. Přes GitHub projdi poslední commity na `main` šablony, od nejnovějšího.
   2. Porovnej s nimi sdílené soubory projektu: `.claude/workflow/RULES.md`, `.claude/skills/*` a `.claude/agents/*`.
   3. Když se všechny shodují s některým commitem, ukaž ho uživateli a po schválení zapiš jeho hash. Když se nic neshoduje, řekni uživateli, které soubory se liší, a zeptej se, který commit zapsat.
