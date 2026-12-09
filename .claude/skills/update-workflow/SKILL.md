@@ -4,7 +4,7 @@ description: Projde nové commity šablony agentic-workflow a po jednom je se sc
 disable-model-invocation: true
 ---
 
-Přenášíš změny šablony `<vlastník>/agentic-workflow` (větev `main`) do tohoto projektu. Projekty si workflow upravují, proto se nic nepřepisuje automaticky. O každém commitu rozhoduje uživatel.
+Přenášíš změny šablony `VitekDobrovsky/agentic-workflow` (větev `main`) do tohoto projektu. Projekty si workflow upravují, proto se nic nepřepisuje automaticky. O každém commitu rozhoduje uživatel.
 
 Neměň kód projektu. Nic nezapisuj, dokud uživatel neschválí plán daného commitu.
 
